@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web - Mikuy Box</title>
+    <!-- Bootstrap por CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Mis estilos -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="encabezado text-center p-3">
+        <h1>Mikuy Box</h1>
+        <h2>Almuerzos ecuatorianos por pedido digital: «Sabor ecuatoriano, a un clic de distancia»</h2>
+        <h3>Desarrollado por Froilán Tejada De La Cruz</h3>
+    </header>
+
+    <nav class="navbar navbar-expand-md navbar-dark menu sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">Mikuy Box</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios o Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="inicio text-center">
+            <div class="container p-3">
+                <h2>Tu almuerzo listo, sin hacer fila</h2>
+                <p>Mira el menú de la semana, elige tu caja desde el celular y recíbela en tu
+                universidad o trabajo, en el centro norte de Quito.</p>
+                <a href="#servicios" class="btn btn-naranja m-3">Ver las cajas</a>
+                <a href="#contacto" class="btn btn-outline-light m-3">Hacer un pedido</a>
+            </div>
+        </section>
+
+        <!-- QUIENES SOMOS -->
+        <section id="quienes" class="container p-3">
+            <h2 class="titulo text-center">Quiénes Somos</h2>
+            <div class="row align-items-center">
+                <div class="col-12 col-md-7">
+                    <p class="texto">Mikuy Box es un emprendimiento de Quito que prepara almuerzos
+                    ecuatorianos en cajas individuales y los vende por pedido digital. La palabra
+                    «mikuy» significa comer en kichwa, y «box» es la caja en la que llega la comida,
+                    pensada para llevar a la universidad o al trabajo. La idea nació porque muchos
+                    estudiantes y trabajadores tienen poco tiempo para almorzar y pierden varios
+                    minutos haciendo fila. Nosotros cocinamos según los pedidos del día, así cada
+                    cliente sabe qué va a comer, cuánto va a pagar y a qué hora le llega. Usamos
+                    ingredientes locales, cuidamos la higiene y queremos que la comida tenga ese
+                    sabor casero que ya conocemos.</p>
+                    <p><strong>Misión:</strong> preparar almuerzos ecuatorianos y entregarlos a tiempo
+                    con un pedido digital sencillo, para que estudiantes y trabajadores de Quito coman
+                    bien sin perder tiempo.</p>
+                    <p><strong>Visión:</strong> ser en cinco años la cocina digital de referencia de
+                    Quito y llegar a otras ciudades del país.</p>
+                </div>
+                <div class="col-12 col-md-5 text-center">
+                    <img src="img/logo.png" alt="Logo de Mikuy Box" class="img-fluid logo p-3">
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS O PRODUCTOS -->
+        <section id="servicios" class="fondo-suave p-3">
+            <div class="container">
+                <h2 class="titulo text-center">Servicios o Productos</h2>
+
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/criollo.jpg" class="card-img-top" alt="Box Criollo">
+                            <div class="card-body text-center">
+                                <h3 class="card-title">Box Criollo</h3>
+                                <p class="card-text">Seco de pollo, carne apanada o pescado, con arroz, menestra o papa, ensalada y jugo o fruta del día.</p>
+                                <p class="precio">USD 4,00</p>
+                                <a href="#contacto" class="btn btn-success">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/chakra.jpg" class="card-img-top" alt="Box Chakra">
+                            <div class="card-body text-center">
+                                <h3 class="card-title">Box Chakra</h3>
+                                <p class="card-text">Opción vegetariana con locro, menestra o tortillas de papa, plátano, ensalada y fruta del día.</p>
+                                <p class="precio">USD 3,75</p>
+                                <a href="#contacto" class="btn btn-success">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-4 mb-3">
+                        <div class="card h-100">
+                            <img src="img/fit.jpg" class="card-img-top" alt="Box Fit">
+                            <div class="card-body text-center">
+                                <h3 class="card-title">Box Fit</h3>
+                                <p class="card-text">Porción controlada de proteína a la plancha o al vapor, vegetales y carbohidrato liviano, con poca fritura.</p>
+                                <p class="precio">USD 4,50</p>
+                                <a href="#contacto" class="btn btn-success">Pedir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="promo p-3 mb-3 text-center">
+                    <h3>Plan semanal: USD 19,00</h3>
+                    <p class="m-0">Cinco almuerzos de lunes a viernes, con la caja que elijas. Se paga por adelantado y el envío es gratis.</p>
+                </div>
+
+                <h3>Adicionales y servicios</h3>
+                <ul>
+                    <li>Bebida natural (jugo o colada): USD 0,75</li>
+                    <li>Envío en el centro norte de Quito: USD 1,00</li>
+                    <li>Retiro en el local</li>
+                    <li>Pedidos de varias cajas para reuniones o eventos</li>
+                </ul>
+
+                <div class="row">
+                    <article class="col-12 col-lg-8 p-3">
+                        <h3>Uno de nuestros platos: seco de pollo</h3>
+                        <p>El seco de pollo es un almuerzo muy conocido en el Ecuador y es parte de las
+                        opciones del Box Criollo. En este video se puede ver cómo se prepara:</p>
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/rxgUE1Ig808"
+                                title="Video de la receta del seco de pollo"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </article>
+
+                    <aside class="col-12 col-lg-4 p-3">
+                        <div class="promo p-3">
+                            <h3>¿Cómo pedir?</h3>
+                            <ol>
+                                <li>El domingo publicamos el menú de la semana.</li>
+                                <li>Pide tu caja hasta las 09:30.</li>
+                                <li>Paga por transferencia o al recibir.</li>
+                                <li>Preparamos tu almuerzo.</li>
+                                <li>Lo recibes entre 12:00 y 13:30.</li>
+                            </ol>
+                            <p class="m-0"><strong>Atención:</strong> lunes a viernes.</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="container p-3">
+            <h2 class="titulo text-center">Contacto</h2>
+            <div class="row">
+                <div class="col-12 col-md-7 mb-3">
+                    <form class="formulario p-3" action="mailto:mikuybox.ec@gmail.com" method="post" enctype="text/plain">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="correo" name="correo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" name="asunto" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success">Enviar mensaje</button>
+                    </form>
+                </div>
+
+                <div class="col-12 col-md-5 p-3">
+                    <p><strong>Correo:</strong> mikuybox.ec@gmail.com</p>
+                    <p><strong>Teléfono / WhatsApp:</strong> 09X XXX XXXX</p>
+                    <p><strong>Dirección:</strong> Centro norte de Quito, Pichincha</p>
+                    <p><strong>Redes:</strong> @mikuybox.ec</p>
+                    <a href="mailto:mikuybox.ec@gmail.com" class="btn btn-danger m-1">Correo</a>
+                    <a href="https://wa.me/?text=Hola%20Mikuy%20Box,%20quiero%20hacer%20un%20pedido" target="_blank" class="btn btn-success m-1">WhatsApp</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Centro+norte+Quito" target="_blank" class="btn btn-secondary m-1">Ubicación</a>
+                    <a href="https://www.facebook.com" target="_blank" class="btn btn-primary m-1">Facebook</a>
+                    <a href="https://www.instagram.com" target="_blank" class="btn btn-naranja m-1">Instagram</a>
+                    <a href="https://www.tiktok.com" target="_blank" class="btn btn-dark m-1">TikTok</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3">
+        <p class="m-0">Froilán Tejada De La Cruz - Desarrollo de Aplicaciones Web - 2026</p>
+    </footer>
+
+    <!-- Necesario para que abra el menú en el celular -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
